@@ -76860,10 +76860,10 @@
     ]
   },
   {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "label": "GW18",
     "last_updated": "2026-12-04T07:15:04.010Z",
-    "_hash": "3596134f096c764f025ea8173a027691",
+    "_hash": "c1b5ca88e17565dca9007f02b6332953",
     "teams": {
       "Blackburn Rovers FC": {
         "atk_played": 18,
@@ -78778,9 +78778,9 @@
           "drawn": 5,
           "lost": 3,
           "gf": 35,
-          "ga": 19,
-          "gd": "+16",
-          "lastSix": "DWWDWW"
+          "ga": 20,
+          "gd": "+15",
+          "lastSix": "WDWWDW"
         },
         {
           "rank": 2,
@@ -78795,10 +78795,10 @@
           "won": 11,
           "drawn": 5,
           "lost": 3,
-          "gf": 30,
+          "gf": 31,
           "ga": 18,
-          "gd": "+12",
-          "lastSix": "WWDWDW"
+          "gd": "+13",
+          "lastSix": "WWWDWD"
         },
         {
           "rank": 3,
@@ -78816,7 +78816,7 @@
           "gf": 28,
           "ga": 20,
           "gd": "+8",
-          "lastSix": "LWWWWW"
+          "lastSix": "WLWWWW"
         },
         {
           "rank": 4,
@@ -78870,7 +78870,7 @@
           "gf": 33,
           "ga": 21,
           "gd": "+12",
-          "lastSix": "LWLWWW"
+          "lastSix": "LLWLWW"
         },
         {
           "rank": 7,
@@ -78885,10 +78885,10 @@
           "won": 10,
           "drawn": 5,
           "lost": 4,
-          "gf": 34,
+          "gf": 35,
           "ga": 20,
-          "gd": "+14",
-          "lastSix": "WDWLDW"
+          "gd": "+15",
+          "lastSix": "LWDWLD"
         },
         {
           "rank": 8,
@@ -78906,11 +78906,11 @@
           "gf": 27,
           "ga": 21,
           "gd": "+6",
-          "lastSix": "DDWWDL"
+          "lastSix": "LDDWWD"
         },
         {
           "rank": 9,
-          "lastRank": 9,
+          "lastRank": 10,
           "rankStatus": "",
           "name": "West Ham United FC",
           "shortName": "West Ham",
@@ -78928,7 +78928,7 @@
         },
         {
           "rank": 10,
-          "lastRank": 10,
+          "lastRank": 11,
           "rankStatus": "",
           "name": "Sheffield United FC",
           "shortName": "Sheff Utd",
@@ -78946,7 +78946,7 @@
         },
         {
           "rank": 11,
-          "lastRank": 11,
+          "lastRank": 9,
           "rankStatus": "",
           "name": "Blackburn Rovers FC",
           "shortName": "Blackburn",
@@ -78975,13 +78975,31 @@
           "won": 8,
           "drawn": 3,
           "lost": 8,
-          "gf": 36,
-          "ga": 27,
+          "gf": 37,
+          "ga": 28,
           "gd": "+9",
-          "lastSix": "DDWWWW"
+          "lastSix": "DDDWWW"
         },
         {
           "rank": 13,
+          "lastRank": 14,
+          "rankStatus": "",
+          "name": "Wrexham FC",
+          "shortName": "Wrexham",
+          "code": "WRE",
+          "points": 26,
+          "deduction": 0,
+          "played": 19,
+          "won": 6,
+          "drawn": 8,
+          "lost": 5,
+          "gf": 22,
+          "ga": 22,
+          "gd": "0",
+          "lastSix": "DWDWDW"
+        },
+        {
+          "rank": 14,
           "lastRank": 13,
           "rankStatus": "",
           "name": "Portsmouth FC",
@@ -78994,27 +79012,9 @@
           "drawn": 5,
           "lost": 7,
           "gf": 22,
-          "ga": 21,
-          "gd": "+1",
-          "lastSix": "LWDLWD"
-        },
-        {
-          "rank": 14,
-          "lastRank": 14,
-          "rankStatus": "",
-          "name": "Wrexham FC",
-          "shortName": "Wrexham",
-          "code": "WRE",
-          "points": 26,
-          "deduction": 0,
-          "played": 19,
-          "won": 6,
-          "drawn": 8,
-          "lost": 5,
-          "gf": 21,
-          "ga": 21,
+          "ga": 22,
           "gd": "0",
-          "lastSix": "WDWDWL"
+          "lastSix": "LLWDLW"
         },
         {
           "rank": 15,
@@ -79050,28 +79050,10 @@
           "gf": 20,
           "ga": 27,
           "gd": "-7",
-          "lastSix": "LWLWLL"
+          "lastSix": "WLWLWL"
         },
         {
           "rank": 17,
-          "lastRank": 19,
-          "rankStatus": "",
-          "name": "Cardiff City FC",
-          "shortName": "Cardiff",
-          "code": "CAR",
-          "points": 21,
-          "deduction": 0,
-          "played": 19,
-          "won": 5,
-          "drawn": 6,
-          "lost": 8,
-          "gf": 31,
-          "ga": 36,
-          "gd": "-5",
-          "lastSix": "LLLWDL"
-        },
-        {
-          "rank": 18,
           "lastRank": 18,
           "rankStatus": "",
           "name": "Millwall FC",
@@ -79087,6 +79069,24 @@
           "ga": 32,
           "gd": "-6",
           "lastSix": "WLLLLL"
+        },
+        {
+          "rank": 18,
+          "lastRank": 19,
+          "rankStatus": "",
+          "name": "Cardiff City FC",
+          "shortName": "Cardiff",
+          "code": "CAR",
+          "points": 21,
+          "deduction": 0,
+          "played": 19,
+          "won": 5,
+          "drawn": 6,
+          "lost": 8,
+          "gf": 31,
+          "ga": 38,
+          "gd": "-7",
+          "lastSix": "WLLLWD"
         },
         {
           "rank": 19,
@@ -79137,10 +79137,10 @@
           "won": 4,
           "drawn": 4,
           "lost": 11,
-          "gf": 15,
+          "gf": 17,
           "ga": 34,
-          "gd": "-19",
-          "lastSix": "DLLLLL"
+          "gd": "-17",
+          "lastSix": "LDLLLL"
         },
         {
           "rank": 22,
@@ -79149,16 +79149,16 @@
           "name": "Burnley FC",
           "shortName": "Burnley",
           "code": "BUR",
-          "points": 14,
+          "points": 15,
           "deduction": 0,
-          "played": 18,
+          "played": 19,
           "won": 2,
-          "drawn": 8,
+          "drawn": 9,
           "lost": 8,
-          "gf": 25,
-          "ga": 35,
+          "gf": 26,
+          "ga": 36,
           "gd": "-10",
-          "lastSix": "WLDLDD"
+          "lastSix": "DWLDLD"
         },
         {
           "rank": 23,
@@ -79167,16 +79167,16 @@
           "name": "Preston North End FC",
           "shortName": "Preston",
           "code": "PNE",
-          "points": 13,
+          "points": 14,
           "deduction": 0,
-          "played": 18,
+          "played": 19,
           "won": 3,
-          "drawn": 4,
+          "drawn": 5,
           "lost": 11,
-          "gf": 19,
-          "ga": 32,
+          "gf": 20,
+          "ga": 33,
           "gd": "-13",
-          "lastSix": "DWDWLL"
+          "lastSix": "DDWDWL"
         },
         {
           "rank": 24,
@@ -79248,8 +79248,8 @@
           "drawn": 2,
           "lost": 1,
           "gf": 22,
-          "ga": 8,
-          "gd": "+14",
+          "ga": 9,
+          "gd": "+13",
           "lastSix": ""
         },
         {
@@ -79284,8 +79284,8 @@
           "drawn": 4,
           "lost": 1,
           "gf": 24,
-          "ga": 17,
-          "gd": "+7",
+          "ga": 19,
+          "gd": "+5",
           "lastSix": ""
         },
         {
@@ -79428,8 +79428,8 @@
           "drawn": 1,
           "lost": 4,
           "gf": 15,
-          "ga": 14,
-          "gd": "+1",
+          "ga": 15,
+          "gd": "0",
           "lastSix": ""
         },
         {
@@ -79481,8 +79481,8 @@
           "won": 4,
           "drawn": 2,
           "lost": 4,
-          "gf": 16,
-          "ga": 14,
+          "gf": 17,
+          "ga": 15,
           "gd": "+2",
           "lastSix": ""
         },
@@ -79562,6 +79562,24 @@
           "rank": 21,
           "lastRank": null,
           "rankStatus": "",
+          "name": "Burnley FC",
+          "shortName": "Burnley",
+          "code": "BUR",
+          "points": 7,
+          "deduction": 0,
+          "played": 10,
+          "won": 0,
+          "drawn": 7,
+          "lost": 3,
+          "gf": 11,
+          "ga": 15,
+          "gd": "-4",
+          "lastSix": ""
+        },
+        {
+          "rank": 22,
+          "lastRank": null,
+          "rankStatus": "",
           "name": "Bristol City FC",
           "shortName": "Bristol C",
           "code": "BRC",
@@ -79574,24 +79592,6 @@
           "gf": 7,
           "ga": 18,
           "gd": "-11",
-          "lastSix": ""
-        },
-        {
-          "rank": 22,
-          "lastRank": null,
-          "rankStatus": "",
-          "name": "Burnley FC",
-          "shortName": "Burnley",
-          "code": "BUR",
-          "points": 6,
-          "deduction": 0,
-          "played": 9,
-          "won": 0,
-          "drawn": 6,
-          "lost": 3,
-          "gf": 10,
-          "ga": 14,
-          "gd": "-4",
           "lastSix": ""
         },
         {
@@ -79645,9 +79645,9 @@
           "won": 6,
           "drawn": 2,
           "lost": 2,
-          "gf": 16,
+          "gf": 17,
           "ga": 11,
-          "gd": "+5",
+          "gd": "+6",
           "lastSix": ""
         },
         {
@@ -79861,8 +79861,8 @@
           "won": 2,
           "drawn": 5,
           "lost": 3,
-          "gf": 7,
-          "ga": 12,
+          "gf": 8,
+          "ga": 13,
           "gd": "-5",
           "lastSix": ""
         },
@@ -79897,9 +79897,9 @@
           "won": 2,
           "drawn": 4,
           "lost": 4,
-          "gf": 10,
+          "gf": 11,
           "ga": 15,
-          "gd": "-5",
+          "gd": "-4",
           "lastSix": ""
         },
         {
@@ -79924,6 +79924,24 @@
           "rank": 17,
           "lastRank": null,
           "rankStatus": "",
+          "name": "Lincoln City FC",
+          "shortName": "Lincoln",
+          "code": "LIN",
+          "points": 10,
+          "deduction": 0,
+          "played": 10,
+          "won": 3,
+          "drawn": 1,
+          "lost": 6,
+          "gf": 9,
+          "ga": 17,
+          "gd": "-8",
+          "lastSix": ""
+        },
+        {
+          "rank": 18,
+          "lastRank": null,
+          "rankStatus": "",
           "name": "Millwall FC",
           "shortName": "Millwall",
           "code": "MIL",
@@ -79935,24 +79953,6 @@
           "lost": 6,
           "gf": 11,
           "ga": 21,
-          "gd": "-10",
-          "lastSix": ""
-        },
-        {
-          "rank": 18,
-          "lastRank": null,
-          "rankStatus": "",
-          "name": "Lincoln City FC",
-          "shortName": "Lincoln",
-          "code": "LIN",
-          "points": 10,
-          "deduction": 0,
-          "played": 10,
-          "won": 3,
-          "drawn": 1,
-          "lost": 6,
-          "gf": 7,
-          "ga": 17,
           "gd": "-10",
           "lastSix": ""
         },
@@ -79978,6 +79978,24 @@
           "rank": 20,
           "lastRank": null,
           "rankStatus": "",
+          "name": "Preston North End FC",
+          "shortName": "Preston",
+          "code": "PNE",
+          "points": 6,
+          "deduction": 0,
+          "played": 10,
+          "won": 1,
+          "drawn": 3,
+          "lost": 6,
+          "gf": 11,
+          "ga": 19,
+          "gd": "-8",
+          "lastSix": ""
+        },
+        {
+          "rank": 21,
+          "lastRank": null,
+          "rankStatus": "",
           "name": "Derby County FC",
           "shortName": "Derby",
           "code": "DER",
@@ -79990,24 +80008,6 @@
           "gf": 8,
           "ga": 21,
           "gd": "-13",
-          "lastSix": ""
-        },
-        {
-          "rank": 21,
-          "lastRank": null,
-          "rankStatus": "",
-          "name": "Preston North End FC",
-          "shortName": "Preston",
-          "code": "PNE",
-          "points": 5,
-          "deduction": 0,
-          "played": 9,
-          "won": 1,
-          "drawn": 2,
-          "lost": 6,
-          "gf": 10,
-          "ga": 18,
-          "gd": "-8",
           "lastSix": ""
         },
         {
