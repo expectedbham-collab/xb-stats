@@ -1,14 +1,14 @@
 # xB Index prediction tracker
 
-Matches scored: 96. Index calls made: 51.
+Matches scored: 108. Index calls made: 56.
 
 | Calls | Correct | Index hit rate vs bookies' expected rate |
 |---|---|---|
-| All calls | 29/51 (57%) | 59% vs 70% (49 priced) |
-| Home Not Win | 12/25 (48%) | 52% vs 72% (23 priced) |
-| Home Win | 7/15 (47%) | 47% vs 61% (15 priced) |
-| Home Not Lose | 10/11 (91%) | 91% vs 80% (11 priced) |
-| Confidence: strong | 12/24 (50%) | 52% vs 72% (23 priced) |
-| Confidence: medium | 17/27 (63%) | 65% vs 69% (26 priced) |
+| All calls | 33/56 (59%) | 61% vs 70% (54 priced) |
+| Home Not Win | 14/28 (50%) | 54% vs 72% (26 priced) |
+| Home Win | 8/16 (50%) | 50% vs 60% (16 priced) |
+| Home Not Lose | 11/12 (92%) | 92% vs 80% (12 priced) |
+| Confidence: strong | 14/27 (52%) | 54% vs 72% (26 priced) |
+| Confidence: medium | 19/29 (66%) | 68% vs 68% (28 priced) |
 
 If the Index hit rate stays above the bookies' expected rate over a few months, the Index is seeing something the market isn't. One weekend proves nothing.
